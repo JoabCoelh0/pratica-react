@@ -1,0 +1,20 @@
+.saiba-mais-button {
+     background-color: transparent;
+     width: 150px;
+     color: #fff;
+     border: 1px solid #fff;
+     border-radius: 25px;
+     padding: 10px 20px;
+     font-size: 1rem;
+     cursor: pointer;
+     transition: background-color 0.3s ease;
+ }
+
+ .saiba-mais-button > a{
+    color: #fff;
+    text-decoration: none;  
+ }
+ 
+ .saiba-mais-button:hover {
+     background-color: #0056b3;
+ }
