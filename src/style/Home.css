@@ -1,13 +1,24 @@
-.home-container{
+.home-background{
     background-image: url('../../public/imagem-home.jfif');
     background-size: cover;
     background-position: center;    
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 200px ;
+}
+.home-container{
     display: flex;
     flex-direction: column;
     justify-content: center;
     width: 100%;    
-    background-color: #2a38b4;
 }
+
+
 
 .home-content{
     font-family: 'Roboto', sans-serif;

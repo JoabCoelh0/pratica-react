@@ -1,10 +1,5 @@
 import "../style/Botao.css";
-import {
-  MdArrowBack,
-  MdArrowForward,
-  MdArrowUpward,
-  MdArrowDownward,
-} from "react-icons/md"; // Importando ícones do Material Design
+import { MdArrowForward } from "react-icons/md"; // Importando ícones do Material Design
 
 
 function Botao({ texto, onClick }) {

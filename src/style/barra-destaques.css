@@ -1,0 +1,36 @@
+.barra-destaques {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100px;
+  background-color: #131F3A;
+}
+
+.barra-destaques-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 85%;
+}
+
+.barra-destaques-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: 100%;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.barra-destaques-item-text > p{
+    margin-left: 10px;
+    font-size: 1.2rem;
+}
+
+.barra-destaques-item-text > span{
+    margin-left: 10px;
+    margin-right: 20px;
+    font-size: 0.9rem;
+}

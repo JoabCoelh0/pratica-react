@@ -36,30 +36,33 @@
 }
 
 .navegacao > ul > li > a{
-    text-decoration: none;
     color: #fff;
     font-size: 1.1rem;
+    text-decoration: none;
 }
 
 
 .navegacao > ul > li > a:hover{
     color: #007bff;
+    padding-bottom: 3px;
+    border-bottom: 2px solid #007bff;
     transition: color 0.3s ease;
 }
 
 .botao-fale-conosco{
+    font-family: 'Roboto', sans-serif;
     background-color: #007bff;
     color: #fff;
     border: none;
     font-size: 1rem;
     cursor: pointer;
     border-radius: 25px;
-    transition: background-color 0.3s ease;
 }
 
 .botao-fale-conosco > a{
     text-decoration: none;
     color: #fff;
     margin: 0 10px;
-    text-decoration: underline
+    text-decoration: none
+
 }
