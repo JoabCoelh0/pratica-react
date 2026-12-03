@@ -4,7 +4,7 @@ function Navegacao() {
     return (
         <div className="navegacao-container">
             <div className="logo">
-                <img src="../../public/logo.png" alt="Logo" srcset="" />
+                <img src="../../public/Logo Tecnovafuturista em Azul e Ciano.png" alt="Logo" />
             </div>
 
             <nav className="navegacao">

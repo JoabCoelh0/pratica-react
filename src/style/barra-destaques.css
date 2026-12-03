@@ -2,7 +2,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100vw;
+  width: 100%;
   height: 100px;
   background-color: #131F3A;
 }
@@ -14,7 +14,7 @@
     width: 85%;
 }
 
-.barra-destaques-item{
+.barra-destaques-item {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -22,6 +22,17 @@
     height: 100%;
     color: white;
     font-size: 1.2rem;
+    border-right: 2px solid #ffffff88;
+}
+
+.barra-destaques-item-destaque{
+display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25%;
+    height: 100%;
+    color: white;
+    font-size: 1.2rem
 }
 
 .barra-destaques-item-text > p{

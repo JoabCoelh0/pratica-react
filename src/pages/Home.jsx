@@ -1,13 +1,15 @@
 import "../style/Home.css"; 
+
 import Botao from "../components/Botao";
 import SaibaMais from "../components/BotaoSaibaMais";
 import Navegacao from "../components/Navegacao";
 import BarraDestaques from "./barra-destaques";
+import SobreMim from "./secao-sobre-mim";
 
 function Home(){
 
     return (
-    <>      
+    <>  
         <div className="home-background">
 
             <div className="home-container">
@@ -21,7 +23,7 @@ function Home(){
                         Soluções digitais modernas para ajudar seu negócio a crescer.
                     </span>
                     <div className="botoes-container">
-                        <Botao texto="Conheça nossos serviços" onClick={() => alert("Botão clicado!")} />
+                        <Botao texto="Conheça nossos serviços" onClick={() => alert("Botão clicado!")}  /> 
 
                         <SaibaMais />
                     </div>
@@ -30,9 +32,9 @@ function Home(){
 
         </div>
         </div>
-
         <BarraDestaques />
-
+        
+        <SobreMim />
     </>
     )
 
