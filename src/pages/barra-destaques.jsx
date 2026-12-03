@@ -31,7 +31,7 @@ function BarraDestaques() {
                     </div>
                 </div>
 
-                <div className="barra-destaques-item">
+                <div className="barra-destaques-item-destaque">
                     <MdBarChart size={45} style={{ color:'#007BFF' }} />
                     <div className="barra-destaques-item-text">
                        <p> Resultados Reais </p>
