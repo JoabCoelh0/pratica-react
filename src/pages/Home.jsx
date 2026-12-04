@@ -5,6 +5,8 @@ import SaibaMais from "../components/BotaoSaibaMais";
 import Navegacao from "../components/Navegacao";
 import BarraDestaques from "./barra-destaques";
 import SobreMim from "./secao-sobre-mim";
+import SecaoServicos from "./Secao-servicos";
+import Feedbacks from "./Feedbacks";
 
 function Home(){
 
@@ -35,6 +37,10 @@ function Home(){
         <BarraDestaques />
         
         <SobreMim />
+        
+        <SecaoServicos />
+
+        <Feedbacks />
     </>
     )
 
