@@ -3,57 +3,62 @@ import { useState } from "react";
 import "../style/Depoimentos.css";
 
 function Depoimentos() {
+  const [slide, setSlide] = useState(0);
 
-    const [slide, setSlide] = useState(0);
+  // Avança 1, mas trava no último depoimento
+  function proximo() {
+    setSlide((prev) => Math.min(prev + 1, depoimentos.length - 1));
+  }
 
-    function proximo() {
-        setSlide(prev => Math.min(prev + 1, depoimentos.length - 1));
-    }
+  // Volta 1, mas trava no primeiro depoimento
+  function anterior() {
+    setSlide((prev) => Math.max(prev - 1, 0));
+  }
 
-    function anterior() {
-        setSlide(prev => Math.max(prev - 1, 0));
-    }
+  const atual = depoimentos[slide];
 
-    return (
-        <div className="depoimentos-container">
-            <div className="depoimentos-titulo">
-                <h1>O que os <span>clientes</span> clientes dizem</h1>
+  return (
+    <section className="depoimentos">
+      <h2>
+        O que nossos <span className="destaque">clientes</span> dizem
+      </h2>
+      <p className="subtitulo">Depoimentos de quem já confia no nosso trabalho.</p>
+
+      <div className="carrossel">
+        <button className="seta" onClick={anterior} aria-label="Depoimento anterior">
+          ←
+        </button>
+
+        <div className="card">
+          <p className="texto">“{atual.mensagem}”</p>
+
+          <div className="autor">
+            <img src={atual.foto} alt={atual.nome} className="avatar" />
+            <div>
+              <strong>{atual.nome}</strong>
+              <span>{atual.profissao}</span>
             </div>
-            
-            
-
-            <div className="slider-viewport">
-                <button className="btn-anterior" 
-                                onClick={anterior}>
-                                &#10094;
-                </button>
-
-                <button className="btn-proximo" onClick={proximo}>
-                                &#10095;
-                </button>
-                <div className="slider-track" style={{ transform: `translateX(-${slide * 100}%)`
-    }}>
-
-                    {depoimentos.map((cliente) => (
-                        <div className="card" key={cliente.id}>
-                            <img src={cliente.foto} alt={cliente.nome} />
-
-                            <div className="text-card">
-                                <h3>{cliente.nome}</h3>
-                                <span>{cliente.profissao}</span>
-                                <p>{cliente.mensagem}</p>
-                            </div>
-                        </div>
-                    ))}
-
-                </div>
-
-                
-            </div>
-
-             
+          </div>
         </div>
-    );
+
+        <button className="seta" onClick={proximo} aria-label="Próximo depoimento">
+          →
+        </button>
+      </div>
+
+      <div className="dots">
+        {depoimentos.map((_, index) => (
+          <button
+            key={index}
+            className={index === slide ? 'dot ativo' : 'dot'}
+            onClick={() => setSlide(index)}
+            aria-label={`Ir para o depoimento ${index + 1}`}
+          />
+        ))}
+      </div>
+    </section>
+  );
 }
+
 
 export default Depoimentos;
