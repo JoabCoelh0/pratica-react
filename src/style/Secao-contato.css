@@ -1,0 +1,85 @@
+.container-contato{
+    display: flex;
+    width: 100%;
+    padding: 40px 250px;
+}
+
+.content-contato{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 40%;
+}
+
+.texto-contato{
+    width: 100%;
+}
+
+.texto-contato h1{
+    font-size: 2rem;
+    margin: 0 0 8px;
+    text-align: start;
+}
+
+.texto-contato p{
+    font-size: 1.2rem;
+    text-align: start;
+}
+
+.conteudo-contato{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.conteudo-contato .contatos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+
+.form-contato{
+    width: 60%;
+    display: flex;
+}
+
+form{
+    background-color: #236add10;
+    border-radius: 16px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}   
+
+.form-group{
+    display: flex;
+    gap: 20px;
+    width: 100%;    
+}
+
+.form-group input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+
+.mensagem{
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-button > button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
